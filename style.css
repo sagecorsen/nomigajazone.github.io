@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin: 30px;
+    text-decoration-skip-ink: auto;
+}
+
+p {
+
+    transition: all ease 0.3s;
+}
+
+p:hover {
+    font-weight: 600;
+    transition: all ease 0.3s;
+}
+
+p:active {
+    color: #d8859e;
+    transition: all ease 0.3s;
+}
+
+footer {
+    color: #ffffff;
+    font-size: smaller;
+    text-align: center;
+    transition: all ease 0.3s;
+    margin: auto;
+    align-content: flex-end;
+    flex-grow: 1;
+}
+
+footer:hover {
+    color: #c1ff72;
+    transition: all ease 0.3s;
+}
+
+h1,
+p,
+h3 {
+    color: white;
+    text-align: center;
+}
+
+h2 {
+    font-weight: 700;
+    color: #3b3a3a;
+    background-color: #c1ff72;
+    border-radius: 50px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    /* Centers horizontally */
+    align-items: center;
+    /* Centers vertically */
+    height: 100vh;
+    flex-direction: column;
+}
+
+div {
+    background-color: #3b3a3a;
+    text-align: center;
+    align-content: center;
+    height: 20em;
+    width: 30em;
+    margin-top: auto;
+    border-radius: 25px;
+    border-width: 2px;
+    border-color: #252424;
+    border-style: solid;
+    transition: all ease 0.3s;
+}
+
+button {
+    background-color: #252424;
+    border-radius: 25px;
+    height: 75px;
+    width: 170px;
+    color: white;
+    border-width: 2px;
+    border-style: double;
+    border-color: #3b3a3a;
+    transition: all ease 0.3s;
+}
+
+button:hover {
+    transition: all ease 0.3s;
+    background-color: #c1ff72;
+    border-style: hidden;
+    color: #252424;
+    font-weight: 700;
+
+}
+
+button:active {
+    background-color: #ffffff33;
+    transition: all ease 0.1s
+}
+
+div:hover {
+    background-color: #252424;
+    border-color: #3b3a3a;
+    border-width: 2px;
+    border-style: solid;
+    transition: all ease 0.3s;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+
+/* From Uiverse.io by adamgiebl */
+.container {
+    width: 100%;
+    height: 100%;
+    --color: rgba(255, 255, 255, 0.1);
+    background-color: #252424;
+    background-image: linear-gradient(0deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%, transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%, transparent),
+        linear-gradient(90deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%, transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%, transparent);
+    background-size: 55px 55px;
+}
+
+/*Custom Highlight*/
+::selection {
+    background: #d8859e;
+}
